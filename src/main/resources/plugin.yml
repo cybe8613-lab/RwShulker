@@ -1,0 +1,9 @@
+name: RwShulkerPro
+version: '1.0'
+main: me.rw.shulker.RwShulkerPro
+api-version: '1.21'
+commands:
+  rwshulker:
+    description: Включить или выключить автосбор в шалкер
+    usage: /rwshulker <on|off>
+    
